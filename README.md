@@ -102,3 +102,9 @@ The tests run on the generated example with `pip install pytest` and `python -m 
 ## Third-party code
 
 `src/ext` contains [Socceraction](https://github.com/ML-KULeuven/socceraction), [SoccerMix](https://github.com/ML-KULeuven/soccermix), and [playervectors](https://github.com/raphaelsenn/playervectors), partly modified and extended for this study. Each is distributed under its own MIT license.
+
+## Acknowledgements
+
+SoccerMix+ extends [SoccerMix](https://github.com/ML-KULeuven/soccermix) and draws extensively on both the original paper and its public code. We express our sincere respect and gratitude to the authors, Tom Decroos, Maaike Van Roy, and Jesse Davis, whose work is the foundation of this study.
+
+> T. Decroos, M. Van Roy, and J. Davis. [SoccerMix: Representing Soccer Actions with Mixture Models](https://doi.org/10.1007/978-3-030-67670-4_28). *ECML PKDD 2020*, pp. 459–474.
