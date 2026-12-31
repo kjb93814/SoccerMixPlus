@@ -1,0 +1,24 @@
+{
+  "season": "data/2023",
+  "model": "outputs/soccermix_plus/model.pkl",
+  "player_retrieval": [
+    {"query": ["Sim Sang-Min"], "signed": "Lee Tae-Seok"},
+    {"query": ["Gustavo"], "signed": "Tiago Orobó"},
+    {"query": ["Seo Min-Woo", "Kim Jin-Ho"], "signed": "Lee Gi-Hyuk"},
+    {"query": ["J. Amano", "Rafa Silva"], "signed": "Hernandes"}
+  ],
+  "tactical_fit": {
+    "matches": 5,
+    "player": "Tiago Orobó",
+    "team": "Jeonbuk Motors",
+    "candidates": [
+      "An Byong-Jun", "Cesinha", "Cheon Seong-Hoon", "Edgar", "F. Mulić", "Gerso", "Go Jae-Hyun", "Heo Yool",
+      "Hernandes", "Hwang Ui-Jo", "Jefferson Galego", "Jeon Jin-Woo", "Joo Min-Kyu", "Kim Bo-Sub", "Kim Dae-Won",
+      "Kim Hyun", "Kim In-Gyun", "Kim Ju-Gong", "L. Veldwijk", "Leandro Ribeiro", "Lee Gwang-Hyeok",
+      "Lee Ho-Jae", "Lee Hui-Gyun", "Lee Jeong-Hyeop", "Lee Keun-Ho", "Lucas Barcelos", "M. Ádám", "P. M'Poku",
+      "Reis", "S. Iljutcenko", "Seo Jin-Su", "Thomás Bedinelli", "Tiago Orobó", "Vitor Gabriel", "Yang Hyun-Jun",
+      "Yu Kang-Hyun", "Yuri Tanque", "Zeca"
+    ]
+  },
+  "output_dir": "outputs/case_studies"
+}

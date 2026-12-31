@@ -1,0 +1,10 @@
+{
+  "base": "../soccermix_plus.json",
+  "model": {
+    "action_groups": {
+      "direction_distance": ["clearance", "dribble", "pass", "shot"],
+      "direction_distance_tempo": []
+    }
+  },
+  "output_dir": "outputs/ablations/no_tempo"
+}

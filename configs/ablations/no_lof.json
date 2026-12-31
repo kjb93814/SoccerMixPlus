@@ -1,0 +1,7 @@
+{
+  "base": "../soccermix_plus.json",
+  "model": {
+    "outlier_filter": false
+  },
+  "output_dir": "outputs/ablations/no_lof"
+}

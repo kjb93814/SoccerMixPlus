@@ -1,0 +1,15 @@
+{
+  "data": {
+    "train": "data/2023",
+    "test": "data/2024"
+  },
+  "model": "outputs/soccermix_plus/model.pkl",
+  "season_labels": ["2023 Season", "2024 Season"],
+  "goal_sequence": {"player": "Yang Min-Hyeok", "game_day": 17, "length": 7},
+  "prototypes": ["interception", "goalkick", "pass", "receival", "corner", "dribble"],
+  "receival": {"player": "Yang Min-Hyeok", "families": ["next_pass", "next_carry", "next_attack"]},
+  "differences": ["interception", "clearance", "pass", "receival", "cross", "dribble"],
+  "players": ["Yang Min-Hyeok", "S. Mugoša"],
+  "teams": ["Ulsan HD", "Jeonbuk Motors"],
+  "output_dir": "outputs/figures"
+}

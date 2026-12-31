@@ -1,0 +1,12 @@
+matplotlib
+matplotsoccer
+numpy
+pandas<3
+pandera
+scikit-learn
+scipy
+seaborn
+tables
+threadpoolctl
+tqdm
+xgboost

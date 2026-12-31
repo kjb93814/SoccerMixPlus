@@ -1,0 +1,7 @@
+{
+  "base": "../soccermix_plus.json",
+  "model": {
+    "tempo": "raw"
+  },
+  "output_dir": "outputs/ablations/unadj_tempo"
+}

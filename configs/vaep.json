@@ -1,0 +1,21 @@
+{
+  "data": {
+    "train": "data/2023",
+    "test": "data/2024"
+  },
+  "model": {
+    "type": "atomic_vaep",
+    "previous_actions": 3,
+    "trees": 100,
+    "max_depth": 3,
+    "learning_rate": 0.1,
+    "seed": 814,
+    "workers": null
+  },
+  "evaluation": {
+    "min_minutes": 900,
+    "normalize_identification": true,
+    "compare_empty_roles": true
+  },
+  "output_dir": "outputs/vaep"
+}

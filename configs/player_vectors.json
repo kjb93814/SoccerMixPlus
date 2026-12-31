@@ -1,0 +1,22 @@
+{
+  "data": {
+    "train": "data/2023",
+    "test": "data/2024"
+  },
+  "model": {
+    "type": "player_vectors",
+    "components": {"shot": 4, "cross": 4, "dribble": 5, "pass": 5},
+    "end_location_actions": ["pass"],
+    "grid": [50, 50],
+    "sigma": 3.0,
+    "max_iter": 1000,
+    "min_minutes": 900,
+    "seed": 814
+  },
+  "evaluation": {
+    "min_minutes": 900,
+    "normalize_identification": false,
+    "compare_empty_roles": true
+  },
+  "output_dir": "outputs/player_vectors"
+}

@@ -1,0 +1,7 @@
+{
+  "base": "../soccermix_plus.json",
+  "model": {
+    "density": "factorized"
+  },
+  "output_dir": "outputs/ablations/fact_density"
+}

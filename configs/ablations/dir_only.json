@@ -1,0 +1,11 @@
+{
+  "base": "../soccermix_plus.json",
+  "model": {
+    "action_groups": {
+      "direction": ["clearance", "corner", "cross", "dribble", "freekick", "goalkick", "pass", "shot", "shot_penalty", "throw_in"],
+      "direction_distance": [],
+      "direction_distance_tempo": []
+    }
+  },
+  "output_dir": "outputs/ablations/dir_only"
+}

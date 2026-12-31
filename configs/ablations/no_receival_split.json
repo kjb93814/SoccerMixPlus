@@ -1,0 +1,7 @@
+{
+  "base": "../soccermix_plus.json",
+  "model": {
+    "receival_split": false
+  },
+  "output_dir": "outputs/ablations/no_receival_split"
+}

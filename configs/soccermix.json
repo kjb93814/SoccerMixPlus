@@ -1,0 +1,29 @@
+{
+  "data": {
+    "train": "data/2023",
+    "test": "data/2024"
+  },
+  "model": {
+    "type": "hierarchical_mixture",
+    "action_groups": {
+      "direction": [
+        "bad_touch", "clearance", "corner", "cross", "dribble", "foul", "freekick", "goal", "goalkick", "interception", "keeper_catch",
+        "offside", "out", "owngoal", "pass", "receival", "shot", "shot_penalty", "tackle", "take_on", "throw_in"
+      ]
+    },
+    "receival_split": false,
+    "outlier_filter": true,
+    "location_components": 20,
+    "extended_location_components": {"dribble": 40, "pass": 40, "receival": 40},
+    "dynamic_components": 20,
+    "training_noise": 1.0,
+    "seed": 814,
+    "workers": null
+  },
+  "evaluation": {
+    "min_minutes": 900,
+    "normalize_identification": true,
+    "compare_empty_roles": false
+  },
+  "output_dir": "outputs/soccermix"
+}
