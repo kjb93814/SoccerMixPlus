@@ -1,0 +1,11 @@
+{
+  "base": "../vaep.json",
+  "data": {
+    "train": "data/example/train",
+    "test": "data/example/test"
+  },
+  "evaluation": {
+    "min_minutes": 360
+  },
+  "output_dir": "outputs/example/vaep"
+}

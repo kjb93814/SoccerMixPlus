@@ -1,0 +1,17 @@
+{
+  "base": "../soccermix.json",
+  "data": {
+    "train": "data/example/train",
+    "test": "data/example/test"
+  },
+  "model": {
+    "location_components": 4,
+    "extended_location_components": {"dribble": 6, "pass": 6, "receival": 6},
+    "dynamic_components": 3,
+    "workers": 2
+  },
+  "evaluation": {
+    "min_minutes": 360
+  },
+  "output_dir": "outputs/example/soccermix"
+}

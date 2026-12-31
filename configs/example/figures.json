@@ -1,0 +1,14 @@
+{
+  "base": "../figures.json",
+  "data": {
+    "train": "data/example/train",
+    "test": "data/example/test"
+  },
+  "model": "outputs/example/soccermix_plus/model.pkl",
+  "season_labels": ["Training season", "Evaluation season"],
+  "goal_sequence": {"player": "Player 008", "game_day": 1, "length": 7},
+  "receival": {"player": "Player 008"},
+  "players": ["Player 008", "Player 009"],
+  "teams": ["Team 0", "Team 1"],
+  "output_dir": "outputs/example/figures"
+}

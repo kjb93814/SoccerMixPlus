@@ -1,0 +1,14 @@
+{
+  "base": "../player_vectors.json",
+  "data": {
+    "train": "data/example/train",
+    "test": "data/example/test"
+  },
+  "model": {
+    "min_minutes": 360
+  },
+  "evaluation": {
+    "min_minutes": 360
+  },
+  "output_dir": "outputs/example/player_vectors"
+}

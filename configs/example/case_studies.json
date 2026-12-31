@@ -1,0 +1,15 @@
+{
+  "season": "data/example/train",
+  "model": "outputs/example/soccermix_plus/model.pkl",
+  "player_retrieval": [
+    {"query": ["Player 005"], "signed": "Player 019"},
+    {"query": ["Player 008", "Player 009"], "signed": "Player 036"}
+  ],
+  "tactical_fit": {
+    "matches": 3,
+    "player": "Player 008",
+    "team": "Team 1",
+    "candidates": ["Player 008", "Player 009", "Player 036", "Player 037", "Player 050", "Player 051"]
+  },
+  "output_dir": "outputs/example/case_studies"
+}
