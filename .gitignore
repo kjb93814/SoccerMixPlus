@@ -1,0 +1,36 @@
+# Provider data and derived files
+/data/*
+!/data/README.md
+!/data/example/
+/data/example/*
+!/data/example/README.md
+/outputs/
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.npy
+*.npz
+*.parquet
+*.csv
+*.json
+!/configs/**/*.json
+*.ipynb
+!/src/ext/**/*.ipynb
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# System
+.DS_Store
+.idea/
+.vscode/
